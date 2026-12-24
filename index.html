@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G1145 - Nautilus Planimeter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <header>
+        <h1>🐙 NAUTILUS PLANIMETER</h1>
+        <p>ABYSSAL TERRITORY CONTROL SYSTEM</p>
+    </header>
+
+    <div class="hud">
+        <div>LEVEL: <span id="level">1</span></div>
+        <div>TIME: <span id="timer">90</span>s</div>
+        <div>SCORE: <span id="score">0</span></div>
+        <div>TARGET AREA: <span id="target">6</span></div>
+        <div>AREA: <span id="area">0</span></div>
+        <div>COMBO: x<span id="combo">0</span></div>
+    </div>
+
+    <div class="canvas-wrapper">
+        <canvas id="gameCanvas" width="800" height="550"></canvas>
+    </div>
+
+    <div class="controls">
+        <button onclick="startGame()">START GAME</button>
+        <button onclick="togglePause()">PAUSE</button>
+        <button onclick="restartGame()">RESTART</button>
+    </div>
+
+    <div id="message">
+        Trace a closed boundary to capture the exact target area!
+    </div>
+
+    <div class="instructions">
+        <h3>HOW TO PLAY</h3>
+        <p>🖱️ Click and drag on grid points to trace a territory.</p>
+        <p>⌨️ Arrow Keys / WASD: Move the planimeter.</p>
+        <p>🔵 Connect the boundary back to your starting point.</p>
+        <p>🟢 Enclose the exact target area to win.</p>
+        <p>⚡ Successful combos extend your timer.</p>
+    </div>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
